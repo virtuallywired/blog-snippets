@@ -5,3 +5,4 @@ Scripts and code examples from the [VirtuallyWired blog](https://virtuallywired.
 ## PowerShell
 
 - [Get-VMFiles.ps1](powershell/Get-VMFiles.ps1) downloads VM console screenshots, logs, and other files from a vSphere datastore. [Read the original post](https://virtuallywired.io/2019/10/14/powercli-script-to-download-vm-screenshots-from-datastore/).
+- [vsan-spbm-rule-report.ps1](powershell/vsan-spbm-rule-report.ps1) reports advanced storage policy rules across vCenter environments. [Read the original post](https://virtuallywired.io/2019/12/15/vsan-storage-policy-advanced-rules-report/).
